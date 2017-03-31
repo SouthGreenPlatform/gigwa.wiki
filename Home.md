@@ -7,3 +7,5 @@
 * Fixed consistency of re-exported AD and PL fields in the case of multiple VCF imports
 * Added Flapjack export format (fjzip extension will be fully supported by the next Flapjack release; before then, just unzip exported archives to obtain map and genotype files)
 * Various bugfixes
+
+New version online at http://gigwa.southgreen.fr/ (check MUSA database to experience a predefined genome browser integration)
