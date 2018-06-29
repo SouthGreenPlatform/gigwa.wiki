@@ -2,17 +2,21 @@
 
 ## v1.5 webapp is available as of june 30th, 2018
 ### Gigwa v1.5 is a transitory version towards v2.0, featuring:
-- a new, user-friendly GUI that makes the application more intuitive to users ; 
+- a new, user-friendly GUI that makes the application more intuitive to users and provides means to manage databases and user permissions upon them ;
 - the ability to work on two groups of individuals, which allows for more advanced filtering possibilities ;
 - a significantly improved tool for visualizing variant distribution ;
 - interoperability via implementation of REST APIs (https://brapi.org/ and http://ga4gh-schemas.readthedocs.io/) ;
 - a prototype BrAPI import functionality.
 
+### Important note
+From v1.5 upwards, anonymous users may only work on public databases or their own temporary data. If you install the webapp on your own server you must log in as gigwadmin (password: nimda) to manage databases and user permissions.
+
 **As a transitory version, no source code or installation bundles are provided.**
 
 Please expect v2.0 to be availabe very soon. This major release will be based on an improved data structure reducing disk space utilization when storing sparse data and increasing search speed in frequent use-cases.
 
-### Latest version online at http://gigwa.southgreen.fr/ and downloadable from http://southgreen.fr/content/gigwa
+### Latest version may be tested online at http://gigwa.southgreen.fr/
+### Webapp may be downloaded from http://southgreen.fr/content/gigwa
 
 ---
 
