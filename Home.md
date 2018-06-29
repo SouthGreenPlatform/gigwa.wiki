@@ -7,9 +7,12 @@
 - a significantly improved tool for visualizing variant distribution ;
 - interoperability via implementation of REST APIs (https://brapi.org/ and http://ga4gh-schemas.readthedocs.io/) ;
 - a prototype BrAPI import functionality.
-### As a transitory version, no source code or installation bundles are provided.
+
+**As a transitory version, no source code or installation bundles are provided.**
 
 Please expect v2.0 to be availabe very soon. This major release will be based on an improved data structure reducing disk space utilization when storing sparse data and increasing search speed in frequent use-cases.
+
+### Latest version online at http://gigwa.southgreen.fr/ and downloadable from http://southgreen.fr/content/gigwa
 
 ---
 
@@ -20,5 +23,3 @@ Please expect v2.0 to be availabe very soon. This major release will be based on
 * Fixed consistency of re-exported AD and PL fields in the case of multiple VCF imports
 * Added Flapjack export format (fjzip extension will be fully supported by the next Flapjack release; before then, just unzip exported archives to obtain map and genotype files)
 * Various bugfixes
-
-New version online at http://gigwa.southgreen.fr/ (check MUSA database to experience a predefined genome browser integration)
