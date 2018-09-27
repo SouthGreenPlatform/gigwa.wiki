@@ -1,5 +1,7 @@
 # Welcome to the Gigwa wiki!
 
+## v2.0alpha webapp is available for download on Gigwa homepage as of september 27th, 2018: http://southgreen.fr/content/gigwa
+
 ## v1.5 webapp is available as of june 30th, 2018
 ### Gigwa v1.5 is a transitory version towards v2.0, featuring:
 - a new, user-friendly GUI that makes the application more intuitive to users and provides means to manage databases and user permissions upon them ;
