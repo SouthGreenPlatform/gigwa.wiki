@@ -5,6 +5,10 @@
 Because of modifications in the data structure, it is incompatible with data imported using previous versions
 v2 is faster, more robust, and adds lots of new functionalities. Expect online documentation soon!
 
+**Source code repository for v2: https://github.com/SouthGreenPlatform/Gigwa2**
+
+---
+
 ## v1.5 webapp is available as of june 30th, 2018
 ### Gigwa v1.5 is a transitory version towards v2.0, featuring:
 - a new, user-friendly GUI that makes the application more intuitive to users and provides means to manage databases and user permissions upon them ;
