@@ -3,8 +3,10 @@
 ## v2.0alpha webapp is available for download on Gigwa homepage as of september 27th, 2018:
 ### http://southgreen.fr/content/gigwa
 Because of modifications in the data structure, it is incompatible with data imported using previous versions
+
 v2 is faster, more robust, and adds lots of new functionalities. Expect online documentation soon!
 
+### Latest version may be tested online at http://gigwa.southgreen.fr/
 **Source code repository for v2: https://github.com/SouthGreenPlatform/Gigwa2**
 
 ---
@@ -24,7 +26,6 @@ From v1.5 upwards, anonymous users may only work on public databases or their ow
 
 Please expect v2.0 to be availabe very soon. This major release will be based on an improved data structure reducing disk space utilization when storing sparse data and increasing search speed in frequent use-cases.
 
-### Latest version may be tested online at http://gigwa.southgreen.fr/
 ### Webapp may be downloaded from http://southgreen.fr/content/gigwa
 
 ---
