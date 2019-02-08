@@ -1,10 +1,10 @@
 # Welcome to the Gigwa wiki!
 
-## v2.0beta webapp is available for download on Gigwa homepage as of december 13th, 2018:
+## v2.0-RC2 webapp is available for download on Gigwa homepage as of february 8th, 2018:
 ### http://southgreen.fr/content/gigwa
 Because of modifications in the data structure, v2 is incompatible with data imported using previous versions
 
-v2 is faster, more robust, and adds lots of new functionalities. Documentation available here: http://southgreen.fr/sites/southgreen.fr/files/uploads/gigwa_releases/Gigwa-v2-docs.pdf
+v2 is faster, more robust, and adds lots of new functionalities. Documentation is now embedded in the web-application
 
 ### Latest version may be tested online at http://gigwa.southgreen.fr/
 **Source code repository for v2: https://github.com/SouthGreenPlatform/Gigwa2**
