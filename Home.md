@@ -4,7 +4,7 @@
 ### http://southgreen.fr/content/gigwa
 
 **v2.1 fixes various bugs and features a query-bookmarking functionality!**
-It also allows to define import and export size limits more conveniently (refer to maxImportSize and maxSearchableBillionGenotypes settings in the docs: for both of them a default setting may now be used in conjunction with settings specific to each user)
+It also allows to define import and export size limits more conveniently (refer to maxImportSize and maxSearchableBillionGenotypes properties in the docs: for both of them a default setting may now be used in conjunction with settings specific to each user)
 
 ### Latest version may be tested online at http://gigwa.southgreen.fr/
 **Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
