@@ -1,13 +1,21 @@
 # Welcome to the Gigwa wiki!
 
+## v2.1-RELEASE webapp and bundles are available for download on Gigwa homepage as of may 17th, 2019:
+### http://southgreen.fr/content/gigwa
+
+**v2.1 fixes various bugs and features a query-bookmarking functionality!**
+It also allows to define import and export size limits more conveniently (refer to maxImportSize and maxSearchableBillionGenotypes settings in the docs: for both of them a default setting may now be used in conjunction with settings specific to each user)
+
+### Latest version may be tested online at http://gigwa.southgreen.fr/
+**Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
+
+---
+
 ## v2.0-RELEASE webapp is available for download on Gigwa homepage as of february 27th, 2019:
 ### http://southgreen.fr/content/gigwa
 Because of modifications in the data structure, v2 is incompatible with data imported using previous versions
 
 v2 is faster, more robust, and adds lots of new functionalities. Documentation is now embedded in the web-application
-
-### Latest version may be tested online at http://gigwa.southgreen.fr/
-**Source code repository for v2: https://github.com/SouthGreenPlatform/Gigwa2**
 
 ---
 
