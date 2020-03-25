@@ -1,6 +1,6 @@
 # Welcome to the Gigwa wiki!
 
-Gigwa v2 wiki is available at https://github.com/SouthGreenPlatform/gigwa/wiki
+Gigwa v2 wiki is available at https://github.com/SouthGreenPlatform/Gigwa2/wiki
 
 ---
 
