@@ -1,29 +1,6 @@
 # Welcome to the Gigwa wiki!
 
-## v2.2-RELEASE webapp and bundles are available for download on Gigwa homepage as of july 15th, 2019:
-### http://southgreen.fr/content/gigwa
-
-**v2.2 provides much faster hapmap import and allows any authentified user to add his own metadata!**
-By upgrading MongoDB version from 4.0.4 to 4.0.10, it also becomes compatible with curl4 
-
-### Latest version may be tested online at http://gigwa.southgreen.fr/
-**Source code repository for v2.x: https://github.com/SouthGreenPlatform/Gigwa2**
-
----
-
-## v2.1-RELEASE webapp and bundles are available for download on Gigwa homepage as of may 17th, 2019:
-### http://southgreen.fr/content/gigwa
-
-**v2.1 fixes various bugs and features a query-bookmarking functionality!**
-It also allows to define import and export size limits more conveniently (refer to maxImportSize and maxSearchableBillionGenotypes properties in the docs: for both of them a default setting may now be used in conjunction with settings specific to each user)
-
----
-
-## v2.0-RELEASE webapp is available for download on Gigwa homepage as of february 27th, 2019:
-### http://southgreen.fr/content/gigwa
-Because of modifications in the data structure, v2 is incompatible with data imported using previous versions
-
-v2 is faster, more robust, and adds lots of new functionalities. Documentation is now embedded in the web-application
+Gigwa v2 wiki is available at https://github.com/SouthGreenPlatform/gigwa/wiki
 
 ---
 
